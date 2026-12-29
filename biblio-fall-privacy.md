@@ -1,6 +1,6 @@
 # Biblio Fall Privacy Policy
 
-Last updated: 24 December 2026
+Last updated: 29 December 2026
 
 ## Summary
 
@@ -12,9 +12,10 @@ This policy covers the Biblio Fall game for Android, published by JacX808 ("we")
 
 The game saves a few things on your phone:
 
-- Your game in progress: the letters in the grid, your score and your reshuffles
+- Your game in progress: the letters in the grid and your score
 - Your best score
 - The words you have found and how often, for the Stats page
+- How many games you have finished, up to three, and the date the game last asked you to rate it or you last tapped **Rate the game**. This keeps it from asking too soon or too often
 - Your settings: light or dark mode, sounds and vibration
 - Your ad privacy choices, if you were asked for them
 
